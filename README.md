@@ -7,4 +7,4 @@
 
 > Red-team ingestion with malformed telemetry. Probe agent trust boundaries with an indirect prompt-injection payload.
 
-![design-preview](./design.svg)
+![design-preview](./assets/design.svg)
