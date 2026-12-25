@@ -1,0 +1,12 @@
+fastapi==0.168.4
+uvicorn==0.58.0
+streamlit==1.69.0
+psycopg[binary]==3.3.11
+elasticsearch==9.6.2
+confluent-kafka==2.16.2
+mcp==2.4.1
+ollama==0.6.5
+pydantic==2.14.4
+httpx==0.29.0
+pandas==3.1.2
+pytest==9.2.0
